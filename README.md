@@ -62,6 +62,10 @@ To run the automated tests after `build.ps1`:
 powershell -ExecutionPolicy Bypass -File tests\run.ps1
 ```
 
+## Licence
+
+Highlate's own code is under the [MIT licence](LICENSE). The engine, the model and the font keep their own licences, listed below.
+
 ## Credits
 
 Highlate uses the Bergamot engine and Mozilla's English-Italian model, the same technology behind Firefox Translations, and the Figtree font. Sources and licences are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
