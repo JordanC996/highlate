@@ -1,0 +1,21 @@
+Highlate includes other people's work. The full texts are in the "licenses" folder.
+
+Translation engine: bergamot.dll
+  Bergamot Translator, by Mozilla and the partners of the Bergamot project - MPL-2.0
+  built in BergamotTranslatorSharp 0.7.0 by Freeesia - MPL-2.0
+  sources: https://github.com/browsermt/bergamot-translator
+           https://github.com/Freeesia/BergamotTranslatorSharp
+  Inside it:
+    Marian NMT - MIT (marian.txt)
+    intgemm - MIT (intgemm.txt)
+    SentencePiece, ruy - Apache 2.0 (Apache-2.0.txt)
+    ssplit-cpp (ssplit-cpp.txt), PCRE2 - BSD (pcre2.txt)
+    yaml-cpp, spdlog, cnpy, mio, phf, zstr, faiss - MIT; CLI11 - BSD; zlib - zlib (one file each)
+    Intel oneAPI Math Kernel Library - Intel Simplified Software License (intel-mkl.txt)
+
+English-Italian model: models\enit
+  Mozilla, Firefox Translations - MPL-2.0
+  https://github.com/mozilla/firefox-translations-models
+
+Font: font\Figtree-Regular.ttf
+  The Figtree Project Authors - SIL Open Font License 1.1 (OFL-1.1.txt)

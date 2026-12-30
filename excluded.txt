@@ -1,0 +1,26 @@
+# Programmi in cui il traduttore non fa niente: un nome per riga, senza .exe.
+# Le finestre classiche di cmd e PowerShell sono sempre escluse.
+# Il file viene riletto a ogni selezione: basta salvarlo.
+
+# Terminali e computer lontani
+WindowsTerminal
+mintty
+alacritty
+wezterm-gui
+putty
+mstsc
+
+# Password
+1Password
+Bitwarden
+KeePass
+KeePassXC
+LastPass
+Dashlane
+NordPass
+ProtonPass
+Proton Pass
+Enpass
+RoboForm
+Keeper
+keeperpasswordmanager

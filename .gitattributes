@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.dll binary
+*.bin binary
+*.spm binary
+*.ttf binary
+*.ico binary
+*.png binary
